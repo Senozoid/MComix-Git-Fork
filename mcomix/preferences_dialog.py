@@ -323,10 +323,15 @@ class _PreferencesDialog(Gtk.Dialog):
 
         page.new_section(_('Magnifying Lens'))
 
-        page.add_row(Gtk.Label(label=_('Magnifying lens size (in pixels):')),
-            self._create_pref_spinner('lens size',
-            1, 50, 400, 1, 10, 0,
-            _('Set the size of the magnifying lens. It is a square with a side of this many pixels.')))
+        page.add_row(Gtk.Label(label=_('Magnifying lens width (in pixels):')),
+            self._create_pref_spinner('lens width',
+            1, 50, 1000, 1, 10, 0,
+            _('Set the width of the magnifying lens to this many pixels.')))
+
+        page.add_row(Gtk.Label(label=_('Magnifying lens height (in pixels):')),
+            self._create_pref_spinner('lens height',
+            1, 50, 1000, 1, 10, 0,
+            _('Set the height of the magnifying lens to this many pixels.')))
 
         page.add_row(Gtk.Label(label=_('Magnification factor:')),
             self._create_pref_spinner('lens magnification',
@@ -856,7 +861,7 @@ class _PreferencesDialog(Gtk.Dialog):
         """Callback for spinner-type preferences."""
         value = spinbutton.get_value()
 
-        if preference == 'lens size':
+        if preference in ('lens width', 'lens height'):
             prefs[preference] = int(value)
 
         elif preference == 'lens magnification':

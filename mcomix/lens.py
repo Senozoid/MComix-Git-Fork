@@ -64,7 +64,7 @@ class MagnifyingLens(object):
             Gtk.ImageType.ANIMATION):
             return
 
-        lens_size = (prefs['lens size'],) * 2 # 2D only
+        lens_size = (prefs['lens width'], prefs['lens height']) # 2D only
         border_size = 1
         rectangle = self._calculate_lens_rect(x, y, *lens_size, border_size)
 

@@ -37,7 +37,8 @@ prefs = {
     'zoom mode': constants.ZoomMode.BEST,
     'default manga mode': False,
     'lens magnification': 2,
-    'lens size': 200,
+    'lens width': 600,
+    'lens height': 400,
     'virtual double page for fitting images': constants.SHOW_DOUBLE_AS_ONE_TITLE | \
                                               constants.SHOW_DOUBLE_AS_ONE_WIDE,
     'double step in double page mode': True,
