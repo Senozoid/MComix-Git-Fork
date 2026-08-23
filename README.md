@@ -1,3 +1,9 @@
+# This is a Fork of MComix
+
+I am not part of the official team behind MComix. Releases exclusive to this 
+fork will be prefixed with `GComix` instead of `MComix`.
+The official MComix source is hosted on [SourceForge](https://sourceforge.net/projects/mcomix/).
+
 # MComix README
 
 ## About

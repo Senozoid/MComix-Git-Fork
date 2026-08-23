@@ -1,3 +1,18 @@
+# (Unofficial) GComix 3.2.0
+## Release date: 2026-08-24
+
+### Wiki fix
+
+- The Maintenance wiki page mentioned having the file 
+  `../mcomix-other/unrar/UnRAR64.dll7` for compilation of distribution 
+  files, but the installer script looked for 
+  `../mcomix-other/unrar/UnRar64.dll`. Wiki page fixed to match script.
+
+### Features
+
+- Magnifying lens can now be a rectangle with separate width and height
+  configurations.
+
 # MComix 3.2.0
 ## Release date: 2026-08-20
 
