@@ -1,17 +1,21 @@
-# (Unofficial) GComix 3.2.0
-## Release date: 2026-08-24
-
-### Wiki fix
-
-- The Maintenance wiki page mentioned having the file 
-  `../mcomix-other/unrar/UnRAR64.dll7` for compilation of distribution 
-  files, but the installer script looked for 
-  `../mcomix-other/unrar/UnRar64.dll`. Wiki page fixed to match script.
+# (MComix Fork) GComix 3.2.0+1.0
+## Release date: 2026-08-25
 
 ### Features
 
 - Magnifying lens can now be a rectangle with separate width and height
   configurations.
+
+### Wiki fix
+
+- Required MSYS2 package names mentioned in Maintenance wiki page 
+  updated to the correct UCRT64 names, some with `python` instead of 
+  `python3`. In the same section, instruction to update packages 
+  corrected and reworded.
+- The Maintenance wiki page mentioned having the file 
+  `../mcomix-other/unrar/UnRAR64.dll7` for compilation of distribution 
+  files, but the installer script looked for 
+  `../mcomix-other/unrar/UnRar64.dll`. Wiki page fixed to match script.
 
 # MComix 3.2.0
 ## Release date: 2026-08-20
