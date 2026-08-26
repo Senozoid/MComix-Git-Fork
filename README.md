@@ -1,8 +1,18 @@
 # This is a Fork of MComix
 
-I am not part of the official team behind MComix. Releases exclusive to this 
-fork will be prefixed with `GComix` instead of `MComix`.
-The official MComix source is hosted on [SourceForge](https://sourceforge.net/projects/mcomix/).
+I am not part of the official team behind MComix, and I can not guarantee any
+standard of quality or continued maintenance. I use and love MComix; here, I 
+have just taken the original code and added some custom modifications.
+The official MComix source is hosted on [SourceForge](https://sourceforge.net/projects/mcomix/), and the `master` branch
+of this repository is a pure mirror of it.
+Releases exclusive to this fork will be marked with `GComix` instead of 
+`MComix`, but the internal files are not renamed. Currently, the version 
+numbers attached to the executables are automated: incremented from the base 
+upstream release. This will be fixed when I have the time to do so.
+
+Please feel free to reach out through Discussions or the issue tracker.
+
+---
 
 # MComix README
 
