@@ -323,14 +323,30 @@ class _PreferencesDialog(Gtk.Dialog):
 
         page.new_section(_('Magnifying Lens'))
 
+        cap_width = 1000
+        cap_height = 1000
+        display = Gdk.Display.get_default()
+        monitor = None
+
+        if self._window and self._window.get_window() and display:
+            gdk_window = self._window.get_window()
+            monitor = display.get_monitor_at_window(gdk_window)
+        elif display:
+            monitor = display.get_primary_monitor()
+
+        if monitor:
+            geo = monitor.get_geometry()
+            cap_width = geo.width
+            cap_height = geo.height
+        
         page.add_row(Gtk.Label(label=_('Magnifying lens width (in pixels):')),
             self._create_pref_spinner('lens width',
-            1, 50, 1000, 1, 10, 0,
+            1, 50, cap_width, 1, 10, 0,
             _('Set the width of the magnifying lens to this many pixels.')))
 
         page.add_row(Gtk.Label(label=_('Magnifying lens height (in pixels):')),
             self._create_pref_spinner('lens height',
-            1, 50, 1000, 1, 10, 0,
+            1, 50, cap_height, 1, 10, 0,
             _('Set the height of the magnifying lens to this many pixels.')))
 
         page.add_row(Gtk.Label(label=_('Magnification factor:')),
