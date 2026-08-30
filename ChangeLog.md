@@ -1,3 +1,11 @@
+# (MComix Fork) GComix 3.2.0+1.1
+## Release date: Future
+
+### Features
+
+- The width and height spinners for magnfying lens in the Preferences
+  dialog are now capped according to the current screen resolution.
+
 # (MComix Fork) GComix 3.2.0+1.0
 ## Release date: 2026-08-25
 
